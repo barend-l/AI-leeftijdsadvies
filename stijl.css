@@ -147,6 +147,8 @@ p { margin: 0 0 1em; }
 .blok--eigen .blok__inhoud { background: var(--vlak); border: 2px solid var(--lijn); border-left: 8px solid var(--accent); border-radius: var(--radius); padding: 1.1rem 1.25rem; }
 .blok__van { color: var(--zacht); margin: 0.4rem 0 0; font-size: 0.95em; }
 
+.blok--nederland .blok__inhoud { background: var(--vlak); border: 2px solid var(--lijn); border-radius: var(--radius); padding: 1.1rem 1.25rem; }
+
 /* Hinderen of helpen */
 .factoren { display: grid; gap: 0.75rem; margin-top: 0.5rem; }
 .factor { background: var(--vlak); border: 2px solid var(--lijn); border-radius: var(--radius); }

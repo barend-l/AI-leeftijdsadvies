@@ -117,6 +117,8 @@
     var vl = verborgen('verborgen-leeftijden'), vd = verborgen('verborgen-domeinen');
     staat.leeftijden = staat.leeftijden.filter(function (l) { return vl.indexOf(l.id) === -1; });
     staat.domeinen = staat.domeinen.filter(function (d) { return vd.indexOf(d.id) === -1; });
+    staat.nederland = {};
+    secties(vind(s, 'in nederland'), 3).forEach(function (x) { staat.nederland[x.kop] = x.tekst; });
     staat.lus = vind(s, 'menselijke lus');
     staat.onderzoek = vind(s, 'over het onderzoek');
   }
@@ -254,6 +256,8 @@
       $('factoren').replaceChildren.apply($('factoren'), c.factoren.map(maakFactor));
       toon('blok-factoren', c.factoren.length > 0);
       werkAllesKnopBij();
+      $('nederland').innerHTML = blokken(staat.nederland[lftId] || '');
+      toon('blok-nederland', !!staat.nederland[lftId]);
       $('bronnen').innerHTML = blokken(c.bronnen);
       $('bronnen-details').open = false;
       var n = $('bronnen').querySelectorAll('p, li').length;

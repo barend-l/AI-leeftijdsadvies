@@ -128,6 +128,17 @@
   }
   function zetParen(s, lijst) { zetLijst(s, lijst.map(function (p) { return (p.sleutel + ': ' + eenRegel(p.waarde)).trim(); })); }
 
+  /* Secties met onderdelen onder ###-koppen: { uitleg, items: [{kop, tekst}] } */
+  function onderdelen(s) {
+    var i = s.body.search(/^### /m);
+    return { uitleg: (i === -1 ? s.body : s.body.slice(0, i)).trim(), items: secties(s.body, 3) };
+  }
+  function zetOnderdelen(s, o) {
+    s.body = '\n' + (o.uitleg ? o.uitleg + '\n\n' : '') + o.items.map(function (x) {
+      return '### ' + eenRegel(x.kop) + '\n\n' + (String(x.tekst).trim() ? String(x.tekst).trim() + '\n\n' : '');
+    }).join('');
+  }
+
   /* Sectie ophalen of, als ze ontbreekt, achteraan toevoegen */
   function sectieOfNieuw(a, kop) {
     var s = vind(a.secties, kop.toLowerCase());
@@ -191,6 +202,7 @@
     leesLeeftijd: leesLeeftijd, schrijfLeeftijd: schrijfLeeftijd, leesBlok: leesBlok, maakBlok: maakBlok,
     leesAlgemeen: leesAlgemeen, schrijfAlgemeen: schrijfAlgemeen, sectie: sectie, sectieOfNieuw: sectieOfNieuw,
     tekstVan: tekstVan, zetTekst: zetTekst, lijstVan: lijstVan, zetLijst: zetLijst,
+    onderdelen: onderdelen, zetOnderdelen: zetOnderdelen,
     paren: paren, zetParen: zetParen, rijen: rijen, zetRijen: zetRijen, maakZip: maakZip
   };
   if (typeof module !== 'undefined' && module.exports) module.exports = Model; else root.Model = Model;

@@ -193,7 +193,7 @@
         vrij('Titel', 'titel', 1), vrij('Inleiding', 'inleiding', 4)),
       el('fieldset', {}, el('legend', { tekst: 'Uitklapteksten onder "Achtergrond"' }),
         vrij('Wat heb je aan deze tool?', 'wat heb je eraan', 10),
-        vrij('Over het onderzoek', 'over het onderzoek', 18, 'Elke regel die begint met ### wordt een eigen uitklapje.'),
+        vrij('Over het onderzoek', 'over het onderzoek', 24, 'Elke regel die begint met ### wordt een eigen uitklapje.'),
         vrij('De menselijke lus', 'menselijke lus', 5)),
       paren('Knoppen, koppen en meldingen', 'teksten in de tool', 'De naam boven elk veld is een vaste code voor een plek op de pagina.'),
       paren('Voettekst', 'voettekst')
@@ -203,7 +203,7 @@
   function tekenIndeling() {
     var a = S.bestanden['algemeen.md'].model;
     var bewaar = function () { gewijzigdBestand('algemeen.md'); werkKiezerBij(); };
-    function tabel(kop, woord, kolommen) {
+    function tabel(kop, woord, kolommen, extra) {
       var s = M.sectie(a, woord); if (!s) return null;
       var rijen = M.rijen(s);
       var houder = el('div', { klasse: 'tabel' });
@@ -214,12 +214,21 @@
             { soort: k.lang ? 'tekst' : 'regel', rijen: 2, breed: k.lang }));
         });
         var h = el('h4', { tekst: 'Code ' }); h.append(el('span', { klasse: 'veld__code', tekst: r[0] }));
+        if (extra) velden.append(extra(r[0]));
         houder.append(el('div', { klasse: 'tabel__rij' }, h, velden));
       });
       return el('fieldset', {}, el('legend', { tekst: kop }), houder);
     }
     $('indeling').replaceChildren.apply($('indeling'), [
-      tabel('Leeftijdsgroepen', 'leeftijdsgroepen', [{ label: 'Leeftijd' }, { label: 'Naam van de fase' }, { label: 'Waar kom je deze groep tegen', lang: true }]),
+      tabel('Leeftijdsgroepen', 'leeftijdsgroepen', [{ label: 'Leeftijd' }, { label: 'Naam van de fase' }, { label: 'Waar kom je deze groep tegen', lang: true }], function (code) {
+        var ns = M.sectieOfNieuw(a, 'In Nederland'), o = M.onderdelen(ns);
+        var item = o.items.filter(function (x) { return x.kop === code; })[0];
+        return veld('In Nederland', item ? item.tekst : '', function (v) {
+          var nu = M.onderdelen(ns), hit = nu.items.filter(function (x) { return x.kop === code; })[0];
+          if (hit) hit.tekst = v; else nu.items.push({ kop: code, tekst: v });
+          M.zetOnderdelen(ns, nu); gewijzigdBestand('algemeen.md');
+        }, { rijen: 7, breed: true, uitleg: 'Kerndoelen, raamwerken of regels die in Nederland bij deze leeftijd horen. Verschijnt als apart blok bij elk advies voor deze leeftijd. Leeg laten betekent: niet tonen.' });
+      }),
       tabel('Ontwikkelingsdomeinen', 'ontwikkelingsdomeinen', [{ label: 'Naam' }, { label: 'Groep in de keuzelijst' }, { label: 'Omschrijving', lang: true }])
     ].filter(Boolean));
   }

@@ -81,6 +81,8 @@ Het deel vóór de dubbele punt is een code en blijft staan. Het deel erna is de
 - etiket-helpt: Kan helpen
 - knop-alles-open: Alles uitklappen
 - knop-alles-dicht: Alles inklappen
+- kop-nederland: In Nederland
+- nederland-toelichting: Toevoeging bij de Nederlandse bewerking. Dit komt niet van Harvard.
 - kop-bronnen: Verder lezen
 - bronnen-toelichting: De bronnen zijn overgenomen uit de oorspronkelijke Engelstalige versie.
 - knop-afdrukken: Afdrukken of opslaan als pdf
@@ -102,6 +104,74 @@ Huisstijl en weergave. Leeg laten betekent: de standaard gebruiken. Kleuren schr
 - kopkleur:
 - verborgen-leeftijden:
 - verborgen-domeinen:
+
+## In Nederland
+
+Per leeftijdsgroep de Nederlandse context: kerndoelen, raamwerken en regels. De koppen met ### zijn de codes van de leeftijdsgroepen en blijven staan. Laat je een tekst leeg, dan verschijnt het blok bij die leeftijd niet.
+
+### 0-2
+
+Voor deze leeftijd bestaan in Nederland geen leerdoelen of landelijke afspraken over AI. De kinderopvang werkt met een eigen pedagogisch beleid. Of en hoe daar schermen en AI-toepassingen worden gebruikt, bepaalt de organisatie zelf.
+
+### 3-5
+
+Voor de peuteropvang bestaan geen leerdoelen over AI. Vanaf groep 1 werkt de basisschool toe naar de kerndoelen van het primair onderwijs. Digitale geletterdheid is daarin een basisvaardigheid, naast taal, rekenen en burgerschap. De kerndoelen hiervoor gelden vanaf augustus 2027 en noemen AI uitdrukkelijk (kerndoel 22D). Hoe een school dat voor kleuters invult, bepaalt ze zelf.
+
+Bron: SLO (2025).
+
+### 6-8
+
+Digitale geletterdheid is een basisvaardigheid, naast taal, rekenen en burgerschap. De kerndoelen hiervoor gelden vanaf augustus 2027; de inspectie houdt er vanaf 2031 toezicht op. AI staat er uitdrukkelijk in (kerndoel 22D, AI verkennen). Aan het eind van de basisschool kunnen leerlingen:
+
+- onderdelen van een AI-systeem beschrijven;
+- herkennen waar het gedrag van AI op menselijk gedrag lijkt;
+- voorbeelden van AI in hun eigen omgeving herkennen;
+- verantwoord omgaan met een AI-systeem.
+
+Bron: SLO (2025).
+
+### 9-11
+
+Digitale geletterdheid is een basisvaardigheid, naast taal, rekenen en burgerschap. De kerndoelen hiervoor gelden vanaf augustus 2027; de inspectie houdt er vanaf 2031 toezicht op. AI staat er uitdrukkelijk in (kerndoel 22D, AI verkennen). Aan het eind van de basisschool kunnen leerlingen:
+
+- onderdelen van een AI-systeem beschrijven;
+- herkennen waar het gedrag van AI op menselijk gedrag lijkt;
+- voorbeelden van AI in hun eigen omgeving herkennen;
+- verantwoord omgaan met een AI-systeem.
+
+Bron: SLO (2025).
+
+### 12-14
+
+In de onderbouw van het voortgezet onderwijs gelden vanaf augustus 2027 kerndoelen voor digitale geletterdheid; de inspectie houdt er vanaf 2031 toezicht op. Bij AI (kerndoel 21D) verkennen leerlingen de mogelijkheden en beperkingen. Ze leren:
+
+- beschrijven welke rol de kwaliteit van data speelt in wat AI oplevert;
+- herkennen hoe bedrijven en overheden AI gebruiken;
+- het verschil beschrijven tussen systemen met vaste regels en systemen die op statistiek berusten;
+- doelgericht, verantwoord en kritisch omgaan met AI.
+
+Op havo en vwo komt daar bij: beschrijven hoe machinelearning werkt en hoe AI wordt getraind, en nadenken over de mogelijkheden en beperkingen.
+
+Bron: SLO (2025).
+
+### 15-17
+
+Voor de bovenbouw van het voortgezet onderwijs bestaat geen apart vak of examenprogramma digitale geletterdheid. De inhoud komt in de vernieuwde examenprogramma's van bestaande vakken, die naar verwachting vanaf schooljaar 2028-2029 worden ingevoerd.
+
+Voor het mbo bestaan geen landelijke kerndoelen over AI. Opleidingen bepalen zelf hoe ze AI-geletterdheid vormgeven. Een bruikbaar uitgangspunt is het AI-GO!-raamwerk van Npuls, dat is gemaakt voor mbo, hbo en wo.
+
+Bronnen: SLO (2025) en Npuls (2025).
+
+### 18-25
+
+Voor mbo, hbo en wo bestaan geen landelijke kerndoelen over AI. Instellingen en opleidingen bepalen zelf hoe ze AI-geletterdheid vormgeven. Twee raamwerken bieden houvast:
+
+- **AI-GO!** van Npuls (2025), gemaakt voor het Nederlandse vervolgonderwijs. Het onderscheidt kennis over AI, vaardigheden met AI en attituden ten aanzien van AI, met ethiek als fundament onder alle drie.
+- **De raamwerken van UNESCO** (2024) voor AI-competenties van studenten en van docenten.
+
+### 26-40
+
+Voor werkenden bestaat geen onderwijskader. Wel verplicht de Europese AI-verordening organisaties die AI gebruiken om ervoor te zorgen dat hun medewerkers voldoende AI-geletterd zijn (artikel 4, van kracht sinds februari 2025).
 
 ## De menselijke lus
 
@@ -156,6 +226,23 @@ De beschrijvingen zijn op verschillende momenten getest met professionals uit de
 ### Wat deze versie beslaat
 
 Deze versie richt zich vooral op neurotypische lerenden tot 40 jaar. Het meeste ontwikkelingsonderzoek is gedaan bij bevolkingsgroepen in het mondiale Noorden (ook wel WEIRD-populaties genoemd) en is daardoor gekleurd door die context. Latere versies en de onderzoeksagenda van Compass moeten dat bereik verbreden.
+
+### Van inzicht naar praktijk
+
+De adviezen laten zien waar AI kan helpen of hinderen. Twee denkkaders uit *Chatten met Napoleon 3.0* (Barend Last en Thijmen Sprakel, 2026) helpen om ze te lezen en toe te passen. Dit onderdeel is een toevoeging bij de Nederlandse bewerking en komt niet van Harvard.
+
+**Ontlasten of omzeilen.** Het verplaatsen van denkwerk naar een hulpmiddel heet in de literatuur cognitive offloading. Er zijn twee vormen. Bij de gunstige vorm neemt AI werk over dat niet bij het leerdoel hoort, zoals de spelling nakijken in een betoog. Er blijft dan aandacht over voor het eigenlijke denkwerk: een redenering opbouwen, bronnen afwegen. Bij de schadelijke vorm slaat iemand de denkstappen over die nodig zijn om iets te leren, bijvoorbeeld door het hele betoog te laten schrijven. Het resultaat ziet er goed uit, terwijl er weinig is geleerd. De vraag bij elke toepassing: hoort dit werk bij wat de leerling of student moet leren? Dan doet die het zelf.
+
+**Hoe menselijk behandel je een chatbot?** Mensen kennen al snel menselijke eigenschappen toe aan een chatbot. De Nielsen Norman Group onderscheidt vier gradaties, van licht naar zwaar:
+
+1. Beleefdheid: netjes zijn tegen de chatbot, zoals tegen een vreemde.
+2. Lof: de chatbot bedanken of prijzen.
+3. Rollenspel: de chatbot een rol geven, bijvoorbeeld die van een ervaren leraar.
+4. Vriendschap: de chatbot zien als vriend of vertrouweling.
+
+Beleefdheid is onschuldig. Lof en rollenspel kunnen betere antwoorden opleveren, maar versterken de indruk dat er iemand aan de andere kant zit. Vriendschap is het meest problematisch: het kan leiden tot overschatting van de technologie en tot mentale problemen, al is het onderzoek daarover niet eenduidig. Dit sluit aan bij de hypotheses over companion-apps in de domeinen Emotie en Relaties.
+
+Meer hierover staat in hoofdstuk 4 en 5 van het boek.
 
 ### Over deze Nederlandse bewerking
 

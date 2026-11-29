@@ -58,6 +58,7 @@ In het dashboard kun je:
 - per leeftijd en domein de samenvatting, aanbevelingen, mijlpalen, stellingen en bronnen aanpassen, en stellingen of aanbevelingen toevoegen en verwijderen;
 - de titel, de inleiding, alle knoppen en koppen, de uitklapteksten en de voettekst aanpassen;
 - de namen van de leeftijdsgroepen en domeinen aanpassen;
+- per leeftijdsgroep het blok **In Nederland** aanpassen, met de kerndoelen, raamwerken en regels die bij die leeftijd horen;
 - per advies een **eigen aanvulling** toevoegen ("Zo doen wij het"), met afspraken of voorbeelden van jouw school. Dat blok staat apart van de tekst van Harvard, zodat zichtbaar blijft wat van wie komt;
 - de **huisstijl** instellen: naam van de school, logo, een accentkleur en een kleur voor titels en knoppen;
 - **leeftijdsgroepen en domeinen verbergen**. Een basisschool toont bijvoorbeeld alleen 3 tot en met 11 jaar, een mbo alleen 15 tot en met 25;
@@ -182,6 +183,7 @@ Open daarna `http://localhost:8000`.
 ## Goed om te weten
 
 - De bronnenlijsten onder `## Bronnen` zijn onvertaald overgenomen uit het origineel.
+- Twee onderdelen zijn toegevoegd bij de Nederlandse bewerking en komen niet van Harvard: het blok "In Nederland" bij elk advies en het uitklapje "Van inzicht naar praktijk", met twee denkkaders uit *Chatten met Napoleon 3.0* (Barend Last en Thijmen Sprakel, 2026). Beide zijn als toevoeging gemarkeerd.
 - Harvard beschrijft in deze versie vooral een neurotypische ontwikkeling tot 40 jaar, op basis van onderzoek uit vooral westerse landen.
 - Voorbeelden uit het Amerikaanse onderwijs zijn omgezet naar de Nederlandse situatie (kinderopvang, basisschool, voortgezet onderwijs, mbo, hbo en universiteit). De inhoud en de voorzichtige formuleringen zijn gelijk gebleven.
 
